@@ -4,4 +4,4 @@ This is a simple .NET Console application that will send the current external IP
 
 ## Configuration
 
-The provide appsettings file contains all the neccesary configuration for the application to work. You only need to provide a webhook URL.
+The provided appsettings file contains all the neccesary configuration for the application to work. You only need to provide a webhook URL.
